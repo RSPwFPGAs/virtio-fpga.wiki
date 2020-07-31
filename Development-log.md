@@ -6,3 +6,5 @@
 ![Dmesg and Ifconfig](https://github.com/RSPwFPGAs/virtio-fpga/blob/master/doc/pic/Qemu%20dmesg%20_%20initialization%20success.png)
 
 ![IO trace from Qemu. virtio_fpga and virtio-net-pci.](https://github.com/RSPwFPGAs/virtio-fpga/blob/master/doc/pic/Qemu%20IO%20trace%20_%20initialization%20success.png)
+
+## [[Date:   Wed Jul 29 22:04:49 2020 +0800](https://github.com/RSPwFPGAs/virtio-fpga/commit/85e1d6045c641687f3e0297c41bb9583c479c16b)] Added 32bit DMA transaction to read VirtQueues. Passed ifconfig up/down, ping, ixy-pktgen.
